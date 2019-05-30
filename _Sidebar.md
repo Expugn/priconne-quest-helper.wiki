@@ -1,4 +1,6 @@
-[Wiki Home Page](https://github.com/Expugn/priconne-quest-helper/wiki "Wiki Home Page")  
+[Wiki Home Page](Home.md)
 > Help
 
 > Setting Guides
+
+* [Amount of Quests Shown](amount-of-quests-shown.md)
