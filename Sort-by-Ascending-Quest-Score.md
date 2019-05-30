@@ -10,11 +10,11 @@
 
 ##### Example
 
-> Sort by Ascending: Quest Score: `DISABLED`<br><br><img src="images/sort-by-ascending-quest-score/2.PNG" alt="Setting is disabled" height="400">
+> Sort by Ascending: Quest Score: `DISABLED`<br><br><img src="images/sort-by-ascending-quest-score/2.PNG" alt="Setting is disabled" width="450">
 
 
 
-> Sort by Ascending: Quest Score: `ENABLED`<br><br><img src="images/sort-by-ascending-quest-score/3.PNG" alt="Setting is enabled" height="400">
+> Sort by Ascending: Quest Score: `ENABLED`<br><br><img src="images/sort-by-ascending-quest-score/3.PNG" alt="Setting is enabled" width="450">
 
 
 When ***enabled***, **inefficient** quests will be displayed ***first***.

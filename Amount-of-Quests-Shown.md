@@ -6,10 +6,10 @@
 
 ##### Example
 
-> Amount of Quests Shown: `10`<br><br><img src="images/amount-of-quests-shown/2.PNG" alt="Setting set to 10" height="400">
+> Amount of Quests Shown: `10`<br><br><img src="images/amount-of-quests-shown/2.PNG" alt="Setting set to 10" width="450">
 
 
-> Amount of Quests Shown: `12`<br><br><img src="images/amount-of-quests-shown/3.PNG" alt="Setting set to 12" height="400">
+> Amount of Quests Shown: `12`<br><br><img src="images/amount-of-quests-shown/3.PNG" alt="Setting set to 12" width="450">
 
 
 ***More*** quests are shown the ***higher*** the number is set.
