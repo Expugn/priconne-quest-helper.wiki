@@ -3,4 +3,4 @@
 
 > Setting Guides
 
-* [Amount of Quests Shown](setting-guides/Amount-of-Quests-Shown.md)
+* [Amount of Quests Shown](Amount-of-Quests-Shown.md)
