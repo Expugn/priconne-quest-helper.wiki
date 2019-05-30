@@ -1,6 +1,6 @@
-[Wiki Home Page](Home.md)
+[Wiki Home Page](Home)
 > Help
 
 > Setting Guides
 
-* [Amount of Quests Shown](Amount-of-Quests-Shown.md)
+* [Amount of Quests Shown](Amount-of-Quests-Shown)
