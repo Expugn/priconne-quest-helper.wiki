@@ -1,8 +1,14 @@
 [Wiki Home Page](Home)
+
 > Help
+* [Items Tab](Items)
+* [Presets Tab](Presets)
+* [Projects Tab](Projects)
+* [Settings Tab](Settings)
+* [Data Management](Data-Management)
+* [Disabling Items](Disabling-Items)
 
 > Setting Guides
-
 * [Amount of Quests Shown](Amount-of-Quests-Shown)
 * [Sort by Ascending: Quest List](Sort-by-Ascending-Quest-List)
 * [Sort by Ascending: Quest Score](Sort-by-Ascending-Quest-Score)
