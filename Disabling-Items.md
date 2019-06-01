@@ -1,4 +1,4 @@
-<img src="images/disabling-items/1.GIF" alt="Item disabling example" width="400"><br>
+[[ images/disabling-items/1.gif | width = 400px ]]
 
 Disabling items is a useful method for keeping track of what 
 `Required Ingredients` you already have.
