@@ -1,5 +1,7 @@
 [Wiki Home Page](Home)
 
+* [Tutorial Videos](Tutorial-Videos)
+
 > Help
 * [Items Tab](Items)
 * [Presets Tab](Presets)
