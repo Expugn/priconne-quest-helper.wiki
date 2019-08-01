@@ -1,7 +1,7 @@
 Big thanks to any content creator who made a video covering the usage of
 `priconne-quest-helper`!
 
-Last Updated: `July 23, 2019`
+Last Updated: `July 31, 2019`
 
 -----
 
@@ -14,6 +14,11 @@ Last Updated: `July 23, 2019`
 <br>
 WindSeal바람물개 | April 14, 2019<br>
 [[프리코네 파밍 허브] 사용하는 기초적인 방법!!](https://youtu.be/1TaWHFtwLoE)
+<br>
+<br>
+<br>
+버츠 | June 16, 2019<br>
+[[프리코네] 장비 파밍 꿀팁! 어디서 돌면 효율적일지?! 버츠의 프리코네 / 프린세스 커넥트 Re:Dive!](https://youtu.be/4_ib4pcEs7Q)
 <br>
 <br>
 <br>
