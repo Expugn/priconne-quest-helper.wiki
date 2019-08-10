@@ -77,6 +77,52 @@ disabled if  `[All Projects...]` is the currently selected project.
 
 -----
 
+##### Prioritizing and Deprioritizing Projects
+
+`Prioritize Project` and `Deprioritize Project` helps increase the 
+`Quest Score` that certain items give which in return **would place a 
+quest with prioritized items higher *if sorting quest score by 
+descending.***
+
+Any item saved in the project will have their quest score modified.<br>
+Their quest score is multiplied by `x2.0`.
+
+If an item's value is worth `1.0` Quest Score, they would be worth `2.0` 
+if they exist in a prioritized project.
+
+After prioritizing a project, there will be a `[★]` to the left of their 
+name to help indicate that they are a prioritized project.
+
+Items that are prioritized will also flash red in the 
+`Recommended Quests` category.
+
+If a project is prioritized, they will also be prioritized if data is
+exported and imported.
+
+-----
+
+##### Completing Projects
+
+`Complete Project` is just a shortcut for deleting the project and 
+removing any of the items that were in it from the blacklist.
+
+If a project's items are all blacklisted, there will be a `[✔]` to the 
+left of the project's name to help indicate that they are "completed".
+
+If a completed project is selected, the `Complete Project` button will 
+be enabled.
+
+Activating the `Complete Project` button will remove all of its items 
+from the blacklist so that item amounts can be rechecked and re-disabled 
+if needed.
+
+:warning: The blacklist is **NOT** saved if you complete a project. This 
+means that if you refresh the page/load the saved blacklist, the 
+blacklist changes made from completing a project will be lost.<br>
+**Make sure to save the blacklist if you want to retain these changes.**
+
+-----
+
 ##### Loading All Projects
 
 It is possible to view all your projects if you have multiple projects 
