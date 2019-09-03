@@ -9,6 +9,8 @@
 * [Settings Tab](Settings)
 * [Data Management](Data-Management)
 * [Disabling Items](Disabling-Items)
+* [Specific Item Filter](Specific-Item-Filter)
+* [Title Backgrounds](Title-Backgrounds)
 
 > Setting Guides
 * [Amount of Quests Shown](Amount-of-Quests-Shown)
