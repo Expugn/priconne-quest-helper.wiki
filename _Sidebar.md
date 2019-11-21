@@ -11,6 +11,7 @@
 * [Disabling Items](Disabling-Items)
 * [Specific Item Filter](Specific-Item-Filter)
 * [Title Backgrounds](Title-Backgrounds)
+* [Webpage Hashes](Hashes)
 
 > Setting Guides
 * [Amount of Quests Shown](Amount-of-Quests-Shown)

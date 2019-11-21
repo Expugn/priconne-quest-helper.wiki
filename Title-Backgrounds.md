@@ -13,3 +13,6 @@ loading `priconne-quest-helper` will default to that title background.
 
 If the title background selected **IS** the default, the title background 
 will change whenever a new default is determined.
+
+The option to change your title background will not appear if you are 
+using `Simple Mode`.
