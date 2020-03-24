@@ -35,7 +35,7 @@ The ingredients for the items you requested are displayed under the `Required In
 
 As of `[1.8.3] - 2020-03-21`, `Grid Search`ing for a unit is now available.
 
-Clicking on the lens image (<img src="images/presets/https://raw.githubusercontent.com/Expugn/priconne-quest-helper/master/images/webpage/lens.png" alt="Lens Image" width="50">) that's to the right of the unit select list will open up this grid search.
+Clicking on the lens image (<img src="https://raw.githubusercontent.com/Expugn/priconne-quest-helper/master/images/webpage/lens.png" alt="Lens Image" width="25">) that's to the right of the unit select list will open up this grid search.
 
 Clicking on a unit's image will open up their information.
 
