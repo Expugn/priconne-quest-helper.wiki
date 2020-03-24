@@ -9,3 +9,9 @@ Simply click on the ingredient you have enough of under
 You can re-enable a disabled ingredient by clicking on it again.
 
 Disabling items will remove it from being used for `Recommended Quests`.
+
+-----
+
+Disabled items ***can be saved so that they are retained even after refreshing or leaving the page*** using the `Blacklist` feature. 
+
+Read about Blacklists in [Projects Tab](Projects) for more information.
