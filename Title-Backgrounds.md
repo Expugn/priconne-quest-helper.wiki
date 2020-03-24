@@ -16,3 +16,12 @@ will change whenever a new default is determined.
 
 The option to change your title background will not appear if you are 
 using `Simple Mode`.
+
+-----
+As of `[1.6.3] - 2020-01-03`, custom title backgrounds are allowed.
+
+You can use custom title backgrounds by selecting `CUSTOM` in the list 
+and inputting an `Image URL` in the input that appears below.
+
+If no image URL is provided, the default title background will be used 
+instead.

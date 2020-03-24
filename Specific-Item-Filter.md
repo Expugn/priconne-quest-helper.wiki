@@ -1,3 +1,5 @@
+<img src="images/specific-item-filter/1.PNG" alt="Presets tab" width="400"><br>
+
 Using the Specific Item Filter is a useful method of searching for any 
 quest that has a certain item.
 
@@ -12,5 +14,5 @@ Only **ONE** item can be filtered for at a time. You can switch to
 searching for a different item simply by clicking on another image.
 
 To stop searching for a specific item, simply click on the filtered item 
-image to turn it off.
+image or the popup with lens image to turn it off.
 

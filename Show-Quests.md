@@ -4,7 +4,8 @@
 
 `Show All Quests`: Display both `NORMAL` and `HARD` quests.<br>
 `Show Normal Quests`: Display only `NORMAL` quests.<br>
-`Show Hard Quests`: Display only `HARD` quests.
+`Show Hard Quests`: Display only `HARD` quests.<br>
+`Show Very Hard Quests`: Display only `VERY HARD` quests.
 
 -----
 

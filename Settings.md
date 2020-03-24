@@ -20,7 +20,7 @@ personal pages instead.** :warning:
 * [Hide Quest Score](Hide-Quest-Score)
 * [Quest Chapter Displayed](Quest-Chapter-Displayed)
 * [Show Quests](Show-Quests)
-* [Items Displayed per Row](Items-Displayed-per-Row)
+* [~~Items Displayed per Row~~ (DEPRECATED SETTING)](Items-Displayed-per-Row)
 * [Ignore Item Rarity in Recipe](Ignore-Item-Rarity-in-Recipe)
 
 -----
