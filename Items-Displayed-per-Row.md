@@ -1,4 +1,9 @@
+:warning: **This setting has been deprecated since `[1.8.6] - 2020-03-24`. Read the `CHANGELOG.md` for more information.** :warning:
+
+-----
+
 <img src="images/items-displayed-per-row/1.PNG" alt="Setting image"><br>
+
 
 `Items Displayed per Row` determines how items should be organized in the `Items` section.
 
