@@ -2,6 +2,14 @@
 
 `Quest Chapter Displayed` filters specific quests to be displayed in the `Recommended Quests` section.
 
+<br><br>
+<img src="images/quest-chapter-displayed/5.PNG" alt="max"><br>
+As of `[1.8.8] - 2020-03-31`, an option to automatically use the max Highest Quest Chapter Displayed is available.
+Checking `Max` and saving your settings (optional) will automatically set `Highest Quest Chapter` to whatever the 
+greatest quest chapter is.
+
+`Highest Quest Chapter` cannot be modified while `Max` is checked.
+
 -----
 
 ##### Example
