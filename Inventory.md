@@ -39,6 +39,19 @@ Inventory Add refers to the second option selected.
 
 Refer to `Usage` for a basic walk-through of how to add items to your 
 inventory.
+<br><br>
+
+<img src="images/inventory/10.PNG" alt=""><br>
+As of `[1.8.11] - 2020-04-05`, you can use the inline inventory editor 
+as an alternative method of adding or removing items to/from your inventory. 
+
+To do this, click on an item image displayed under `Recommended Quests`.<br> 
+This will open a editor that will display the amount of items you need above 
+the item image and the amount of items you currently have in your inventory 
+above the add/subtract buttons. 
+
+Click the buttons to adjust your inventory amount quickly and tap anywhere in
+`Recommended Quests` to close the editor.
 
 -----
 
