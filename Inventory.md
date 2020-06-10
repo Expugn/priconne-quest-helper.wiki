@@ -53,6 +53,14 @@ above the add/subtract buttons.
 Click the buttons to adjust your inventory amount quickly and tap anywhere in
 `Recommended Quests` to close the editor.
 
+<img src="images/inventory/11.PNG" alt=""><br>
+As of `[2.1.4] - 2020-06-10`, you can click on your current inventory count 
+(or anywhere on the dark rectangle) to open an input to make adjustments 
+to your inventory without the need for the buttons or going into the inventory modal.
+
+After adjusting the input, you must click the `OK` button or your `ENTER` key 
+while the input is selected to confirm your changes.
+
 -----
 
 ##### Inventory Mode: Remove
