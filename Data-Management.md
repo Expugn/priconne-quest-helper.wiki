@@ -2,10 +2,18 @@
 <img src="images/data-management/2.PNG" alt="Data Import page" width="400"><br>
 
 The `Data Management` feature is available if you want to bring your
-saved `Projects`, `Blacklist`, or `Settings` data to a different device.
+saved `Projects`, `Blacklist`, or `Settings` data **to a different device**.
 
 To use this feature, your browser must support the usage of 
 `Local Storage`.
+
+:warning: **PLEASE NOTE THAT YOU DO NOT NEED TO EXPORT DATA FOR EVERY CHANGE YOU MAKE IF YOU ARE USING THE SAME DEVICE AND WEB BROWSER.
+*THIS IS ONLY FOR TRANSFERRING DATA BETWEEN DIFFERENT DEVICES!*** :warning:
+
+If you are using the same device and web browser, your `priconne-quest-helper` data will be saved to your browser's LocalStorage and your
+data will be restored on your next use even if you close the web browser.
+
+***Export Data is occasionally erased.* Do not distribute a Data Import URL in any guides or permanent bodies of text because it may be erased at some point.**
 
 -----
 

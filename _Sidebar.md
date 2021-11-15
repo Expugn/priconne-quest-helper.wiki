@@ -23,3 +23,6 @@
 * [Show Quests](Show-Quests)
 * [Items Displayed per Row](Items-Displayed-per-Row)
 * [Ignore Item Rarity in Recipe](Ignore-Item-Rarity-in-Recipe)
+* [Display Settings](Display-Settings)
+* [Show Priority Items First](Show-Priority-Items-First)
+* [Quest Drop Buff](Quest-Drop-Buff)

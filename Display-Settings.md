@@ -7,6 +7,32 @@
 
 Regardless of your selection, the drop percent or amount required will be displayed if you hover over the item.
 
+<br>
+
+<img src="images/display-settings/4.PNG" alt="Subtract Amount From Inventory is enabled"><br>
+As of `[2.9.2] - 2021-01-30`, `Subtract Amount From Inventory` has been added.<br>
+This subtracts the `Amount Required` from the item amount you have in your `Inventory`.<br>
+<img src="images/display-settings/5.PNG" alt="Example of how the setting works"><br>
+As an example, the original `Amount Required` for these items in the image were:<br>
+```
+    - Scarlet Dragon's Claw Fire Ring Fragment: 30
+    - Ice Bow - Freezing Tear Fragment: 90
+    - Senka Dance Armor Fragment: 30
+```
+    
+In my `Inventory`, I have:<br>
+```
+    - Scarlet Dragon's Claw Fire Ring Fragment: 12
+    - Ice Bow - Freezing Tear Fragment: 5
+    - Senka Dance Armor Fragment: 3
+```
+So the end result is:<br>
+```
+    - Scarlet Dragon's Claw Fire Ring Fragment: 18
+    - Ice Bow - Freezing Tear Fragment: 85
+    - Senka Dance Armor Fragment: 27
+```
+
 
 -----
 

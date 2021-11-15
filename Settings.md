@@ -22,6 +22,8 @@ personal pages instead.** :warning:
 * [Show Quests](Show-Quests)
 * [~~Items Displayed per Row~~ (DEPRECATED SETTING)](Items-Displayed-per-Row)
 * [Ignore Item Rarity in Recipe](Ignore-Item-Rarity-in-Recipe)
+* [Show Priority Items First](Show-Priority-Items-First)
+* [Quest Drop Buff](Quest-Drop-Buff)
 
 -----
 
