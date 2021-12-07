@@ -36,3 +36,20 @@ Example URL: `https://expugn.github.io/priconne-quest-helper/#simple#use-png`
 
 This will enable `Simple Mode` but also force the usage of `.png` images, 
 in case if you wanted the best of both worlds.
+
+# Quest, Recipe, and Character Data Page Hashes
+As of `[2.19.1] - 2021-11-16`, you can add Hashes to the quest, recipe, 
+and character data pages to have them point to specific sections of the page.
+
+### Quest Data Page Hash Examples
+- <https://expugn.github.io/priconne-quest-helper/pages/quest-data/#29-7>
+- <https://expugn.github.io/priconne-quest-helper/pages/quest-data/#11-1H>
+- <https://expugn.github.io/priconne-quest-helper/pages/quest-data/#29-1VH>
+
+### Recipe Data Page Hash Examples
+- <https://expugn.github.io/priconne-quest-helper/pages/recipe-data/#Sun_Amulet>
+- <https://expugn.github.io/priconne-quest-helper/pages/recipe-data/#Gold_King's_Armor>
+
+### Character Data Page Hash Examples
+- <https://expugn.github.io/priconne-quest-helper/pages/character-data/#miyako>
+- <https://expugn.github.io/priconne-quest-helper/pages/character-data/#summer_pecorine>
