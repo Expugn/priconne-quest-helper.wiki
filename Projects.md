@@ -112,14 +112,27 @@ left of the project's name to help indicate that they are "completed".
 If a completed project is selected, the `Complete Project` button will 
 be enabled.
 
-Activating the `Complete Project` button will remove all of its items 
+~~Activating the `Complete Project` button will remove all of its items 
 from the blacklist so that item amounts can be rechecked and re-disabled 
-if needed.
+if needed.~~<br>
+As of `[2.28.2] - 2022-07-25`, this button functionality has been moved.
 
 :warning: The blacklist is **NOT** saved if you complete a project. This 
 means that if you refresh the page/load the saved blacklist, the 
 blacklist changes made from completing a project will be lost.<br>
 **Make sure to save the blacklist if you want to retain these changes.**
+
+<img src="images/projects/2.PNG" alt="Projects tab" width="400"><br>
+As of `[2.28.2] - 2022-07-25`, the `Complete Project` button has been
+changed to now open a modal. In this modal, you can view a project's
+requested items and required ingredients. Clicking on an requested item
+will "partially complete" the project, reducing the amount by `1` and
+using items from your inventory. Blacklisted ingredients are ignored and
+will not be consumed with this method. Compared to a full completion,
+a partial completion will not remove the blacklist status of an item.
+
+The `Complete Project` button in this modal will perform a full
+completion of a project.
 
 -----
 
